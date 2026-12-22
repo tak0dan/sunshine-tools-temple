@@ -5,7 +5,10 @@ U8 *sun_cd=MStrPrint("%C:",Drv2Let);
 U8 *res=StrNew("");
 U0 R(Bool ok,U8 *name)
 {
-  U8 *t=MStrPrint("%sSUN-TEST %s %s\n",res,ok?"PASS":"FAIL",name);
+  U8 *w="FAIL",*t;
+  if (ok)
+    w="PASS";
+  t=MStrPrint("%sSUN-TEST %s %s\n",res,w,name);
   Free(res);
   res=t;
 }

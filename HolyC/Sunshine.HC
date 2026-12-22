@@ -153,7 +153,7 @@ I64 SunDoctor()
   SunCheck("drive C is writable",DrvIsWritable('C'));
   SunCheck("a file written to C: reads back the same",SunWriteCheck("C:/Home/Sunshine.TMP",probe,8));
   Del("C:/Home/Sunshine.TMP",FALSE,FALSE,FALSE);
-  SunCheck("kernel image C:/Kernel/Kernel.BIN.C is present",SunSize("C:/Kernel/Kernel.BIN.C")>0);
+  SunCheck("boot kernel C:/0000Boot/0000Kernel.BIN.C is present",SunSize("C:/0000Boot/0000Kernel.BIN.C")>0);
   SunCheck("compiler image C:/Compiler/Compiler.BIN.Z is present",SunSize("C:/Compiler/Compiler.BIN.Z")>0);
   SunCheck("C:/Home and C:/Adam exist",SunIsDir("C:/Home") && SunIsDir("C:/Adam"));
   if (Let2Drv('D',FALSE))
