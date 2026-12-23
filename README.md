@@ -1,3 +1,5 @@
+[English](README.md) | [Українська](README.uk.md) | [Español](README.es.md) | [Français](README.fr.md)
+
 # sunshine-tools-temple
 
 The Sunshine tools for the **Temple** sun (TempleOS converted by the Sunshine conversion CD), written in HolyC. Same command names as on every other sun, kept to the TempleOS way: ring 0, one address space, no daemons, one readable source file you can `#include`, no network.
