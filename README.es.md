@@ -2,7 +2,7 @@
 
 # sunshine-tools-temple
 
-Las herramientas de Sunshine para el sol **Temple** (TempleOS convertido por el CD de conversión de Sunshine), escritas en HolyC. Los mismos nombres de comandos que en cualquier otro sol, ajustados al estilo de TempleOS: anillo 0, un solo espacio de direcciones, sin demonios, un archivo fuente legible que puedes `#include`, sin red.
+Las herramientas de Sunshine para el Sun **Temple** (TempleOS convertido por el CD de conversión de Sunshine), escritas en HolyC. Los mismos nombres de comandos que en cualquier otro Sun, ajustados al estilo de TempleOS: anillo 0, un solo espacio de direcciones, sin demonios, un archivo fuente legible que puedes `#include`, sin red.
 
 Estado: **0.1.0, temprano.** `tests/lint.py` pasa en el anfitrión; la suite de QEMU está escrita pero aún no se ha ejecutado (véase Pruebas). Sin hardware real.
 
@@ -30,6 +30,6 @@ Añade `Sunshine.HC` al manifiesto de conversión de Temple (`components.json`: 
 
 ## Pruebas
 - `tests/lint.py [--verify-api TEMPLEOS_OR_TINKEROS_SOURCES]`: equilibrio de sintaxis; toda función llamada está definida aquí o es una función de TempleOS listada en `tests/known_api.txt` y encontrada en las fuentes.
-- `tests/SunTest.HC` se ejecuta dentro de TempleOS; `tests/qemu_e2e.py` arranca una copia de un TempleOS instalado en QEMU con un CD de prueba, lo ejecuta y guarda capturas (úsalo bajo el `vm.lock` compartido; necesita el `vm.py` y el `redsea.py` del sol Temple).
+- `tests/SunTest.HC` se ejecuta dentro de TempleOS; `tests/qemu_e2e.py` arranca una copia de un TempleOS instalado en QEMU con un CD de prueba, lo ejecuta y guarda capturas (úsalo bajo el `vm.lock` compartido; necesita el `vm.py` y el `redsea.py` del Sun Temple).
 ## Licencia
 Código: GPL-3.0-or-later para el proyecto Sunshine; `Sunshine.HC` se ofrece además como dominio público, como TempleOS.
